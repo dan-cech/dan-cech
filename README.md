@@ -1,4 +1,4 @@
-![splash](https://dan-cech-splashtext.vercel.app/api/splash?t=Also%20visit%20my%20repos%21&t=Now%20with%20more%20bugs%21&t=Works%20on%20my%20machine%21&t=Gongo%20goop.&t=dan-cech)
+![splash](https://dan-cech-splashtext.vercel.app/api/splash?t=Also%20visit%20my%20repos%21&t=Now%20with%20more%20bugs%21&t=Works%20on%20my%20machine%21&t=Gongo%20goop.&t=dan-cech&t=Isaac%20lived%20in%20a%20small%20house%20on%20a%20hill.)
 
 <!--
 ```
